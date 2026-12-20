@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bagora | Bags for Ladies, Men, Kids &amp; School</title>
+  <meta name="description" content="Bagora: handbags, backpacks, laptop bags, kids bags and school bags. Prices in UGX with delivery across Uganda.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Poppins:wght@400;500;600&family=Caveat:wght@500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ============ HEADER / MENU ============ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="logo">Bagora<small>Bags</small></a>
+
+      <nav id="main-nav" class="main-nav" aria-label="Main menu">
+        <a href="#home">Home</a>
+        <a href="#shop">Shop</a>
+        <a href="#categories">Categories</a>
+        <a href="#about">About</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-icons">
+        <a href="#contact" class="hide-mobile" aria-label="Account">&#128100;</a>
+        <a href="#shop" class="hide-mobile" aria-label="Wishlist">&#9825;</a>
+        <a href="#shop" class="cart" aria-label="Cart">&#128717;<span id="cart-count">0</span></a>
+        <a href="#shop" class="btn btn-small hide-mobile">Shop Now &rarr;</a>
+        <button id="menu-toggle" class="menu-toggle" aria-label="Open menu" aria-expanded="false">&#9776;</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ============ HOME / HERO ============ -->
+    <section id="home" class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="eyebrow">New collection</p>
+          <h1>Carry Your World, <em>Beautifully.</em></h1>
+          <p>Stylish, strong bags for ladies, men, kids and school &mdash; designed for every moment, made to last.</p>
+          <a href="#shop" class="btn">Shop New Collection &rarr;</a>
+          <ul class="hero-points">
+            <li>&#10024; Premium <small>Quality</small></li>
+            <li>&#128092; Stylish <small>Designs</small></li>
+            <li>&#128666; Delivery <small>Across Uganda</small></li>
+          </ul>
+        </div>
+        <div class="hero-photo">
+          <img src="images/hero.jpg" alt="Woman holding a brown and cream leather handbag">
+          <p class="script">More Than Bags</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CATEGORIES ============ -->
+    <section id="categories" class="section container">
+      <h2 class="title left">Shop by Category</h2>
+      <div class="cat-groups">
+      <div class="cat-group">
+        <div class="group-head"><h3>Ladies&rsquo; Bags</h3><a href="#shop" data-filter="ladies">View all &rarr;</a></div>
+        <div class="cat-row">
+          <a href="#shop" class="cat-card" data-filter="tote"><span class="cat-img"><img src="images/cat-tote.jpg" alt="Tote Bags"></span><h4>Tote Bags</h4></a>
+          <a href="#shop" class="cat-card" data-filter="shoulder"><span class="cat-img"><img src="images/cat-shoulder.jpg" alt="Shoulder Bags"></span><h4>Shoulder Bags</h4></a>
+          <a href="#shop" class="cat-card" data-filter="crossbody"><span class="cat-img"><img src="images/cat-crossbody.jpg" alt="Crossbody Bags"></span><h4>Crossbody Bags</h4></a>
+        </div>
+      </div>
+      <div class="cat-group">
+        <div class="group-head"><h3>Men&rsquo;s Bags</h3><a href="#shop" data-filter="men">View all &rarr;</a></div>
+        <div class="cat-row">
+          <a href="#shop" class="cat-card" data-filter="men-backpack"><span class="cat-img"><img src="images/cat-backpack.jpg" alt="Backpacks"></span><h4>Backpacks</h4></a>
+          <a href="#shop" class="cat-card" data-filter="laptop"><span class="cat-img"><img src="images/laptop.svg" alt="Laptop &amp; Office Bags"></span><h4>Laptop &amp; Office Bags</h4></a>
+          <a href="#shop" class="cat-card" data-filter="travel"><span class="cat-img"><img src="images/travel.svg" alt="Travel &amp; Duffel Bags"></span><h4>Travel &amp; Duffel Bags</h4></a>
+        </div>
+      </div>
+      <div class="cat-group">
+        <div class="group-head"><h3>Kids&rsquo; Bags</h3><a href="#shop" data-filter="kids">View all &rarr;</a></div>
+        <div class="cat-row">
+          <a href="#shop" class="cat-card" data-filter="kids-backpack"><span class="cat-img"><img src="images/kids-backpack.svg" alt="Kids Backpacks"></span><h4>Kids Backpacks</h4></a>
+          <a href="#shop" class="cat-card" data-filter="sling"><span class="cat-img"><img src="images/sling.svg" alt="Mini Sling Bags"></span><h4>Mini Sling Bags</h4></a>
+          <a href="#shop" class="cat-card" data-filter="lunch"><span class="cat-img"><img src="images/lunch.svg" alt="Lunch Bags"></span><h4>Lunch Bags</h4></a>
+        </div>
+      </div>
+      <div class="cat-group">
+        <div class="group-head"><h3>School Bags</h3><a href="#shop" data-filter="school">View all &rarr;</a></div>
+        <div class="cat-row">
+          <a href="#shop" class="cat-card" data-filter="primary"><span class="cat-img"><img src="images/primary.svg" alt="Primary School Bags"></span><h4>Primary School Bags</h4></a>
+          <a href="#shop" class="cat-card" data-filter="secondary"><span class="cat-img"><img src="images/secondary.svg" alt="Secondary School Bags"></span><h4>Secondary School Bags</h4></a>
+          <a href="#shop" class="cat-card" data-filter="trolley"><span class="cat-img"><img src="images/trolley.svg" alt="Trolley School Bags"></span><h4>Trolley School Bags</h4></a>
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <!-- ============ SHOP / BEST SELLERS ============ -->
+    <section id="shop" class="section container">
+      <div class="section-head">
+        <h2 class="title left">Best Sellers</h2>
+        <div class="filters" role="group" aria-label="Filter bags">
+          <button class="filter active" data-filter="all">All</button>
+          <button class="filter" data-filter="ladies">Ladies</button>
+          <button class="filter" data-filter="men">Men</button>
+          <button class="filter" data-filter="kids">Kids</button>
+          <button class="filter" data-filter="school">School</button>
+        </div>
+      </div>
+      <div class="product-grid">
+        <article class="product" data-group="ladies" data-sub="tote">
+          <div class="p-img"><span class="tag">Ladies</span>
+            <img src="images/p-tote.jpg" alt="Classic Leather Tote" loading="lazy">
+            <button class="wish" aria-label="Add Classic Leather Tote to wishlist">&#9825;</button>
+          </div>
+          <h3>Classic Leather Tote</h3>
+          <p class="stars" aria-label="5 out of 5 stars">★★★★★ <span>(128)</span></p>
+          <p class="price"><strong>UGX 185,000</strong></p>
+          <button class="btn add-to-cart">&#128722; Add to Cart</button>
+        </article>
+        <article class="product" data-group="ladies" data-sub="crossbody">
+          <div class="p-img"><span class="badge">-15%</span><span class="tag">Ladies</span>
+            <img src="images/p-quilted.jpg" alt="Quilted Chain Bag" loading="lazy">
+            <button class="wish" aria-label="Add Quilted Chain Bag to wishlist">&#9825;</button>
+          </div>
+          <h3>Quilted Chain Bag</h3>
+          <p class="stars" aria-label="4.5 out of 5 stars">★★★★½ <span>(95)</span></p>
+          <p class="price"><strong>UGX 165,000</strong> <del>UGX 195,000</del></p>
+          <button class="btn add-to-cart">&#128722; Add to Cart</button>
+        </article>
+        <article class="product" data-group="ladies" data-sub="crossbody">
+          <div class="p-img"><span class="tag">Ladies</span>
+            <img src="images/p-crossbody.jpg" alt="Elegant Crossbody" loading="lazy">
+            <button class="wish" aria-label="Add Elegant Crossbody to wishlist">&#9825;</button>
+          </div>
+          <h3>Elegant Crossbody</h3>
+          <p class="stars" aria-label="5 out of 5 stars">★★★★★ <span>(110)</span></p>
+          <p class="price"><strong>UGX 145,000</strong></p>
+          <button class="btn add-to-cart">&#128722; Add to Cart</button>
+        </article>
+        <article class="product" data-group="ladies" data-sub="shoulder">
+          <div class="p-img"><span class="badge">-16%</span><span class="tag">Ladies</span>
+            <img src="images/p-shoulder.jpg" alt="Everyday Shoulder Bag" loading="lazy">
+            <button class="wish" aria-label="Add Everyday Shoulder Bag to wishlist">&#9825;</button>
+          </div>
+          <h3>Everyday Shoulder Bag</h3>
+          <p class="stars" aria-label="4.5 out of 5 stars">★★★★½ <span>(76)</span></p>
+          <p class="price"><strong>UGX 135,000</strong> <del>UGX 160,000</del></p>
+          <button class="btn add-to-cart">&#128722; Add to Cart</button>
+        </article>
+        <article class="product" data-group="men" data-sub="men-backpack">
+          <div class="p-img"><span class="tag">Men</span>
+            <img src="images/cat-backpack.jpg" alt="Leather Look Backpack" loading="lazy">
+            <button class="wish" aria-label="Add Leather Look Backpack to wishlist">&#9825;</button>
+          </div>
+          <h3>Leather Look Backpack</h3>
+          <p class="stars" aria-label="4.5 out of 5 stars">★★★★½ <span>(64)</span></p>
+          <p class="price"><strong>UGX 165,000</strong></p>
+          <button class="btn add-to-cart">&#128722; Add to Cart</button>
+        </article>
+        <article class="product" data-group="men" data-sub="laptop">
+          <div class="p-img"><span class="badge">-14%</span><span class="tag">Men</span>
+            <img src="images/laptop.svg" alt="Laptop Briefcase 15.6&quot;" loading="lazy">
+            <button class="wish" aria-label="Add Laptop Briefcase 15.6&quot; to wishlist">&#9825;</button>
+          </div>
+          <h3>Laptop Briefcase 15.6&quot;</h3>
+          <p class="stars" aria-label="4.5 out of 5 stars">★★★★½ <span>(52)</span></p>
+          <p class="price"><strong>UGX 150,000</strong> <del>UGX 175,000</del></p>
+          <button class="btn add-to-cart">&#128722; Add to Cart</button>
+        </article>
+        <article class="product" data-group="men" data-sub="laptop">
+          <div class="p-img"><span class="tag">Men</span>
+            <img src="images/messenger.svg" alt="Canvas Messenger Bag" loading="lazy">
+            <button class="wish" aria-label="Add Canvas Messenger Bag to wishlist">&#9825;</button>
+          </div>
+          <h3>Canvas Messenger Bag</h3>
+          <p class="stars" aria-label="4 out of 5 stars">★★★★☆ <span>(41)</span></p>
+          <p class="price"><strong>UGX 95,000</strong></p>
+          <button class="btn add-to-cart">&#128722; Add to Cart</button>
+        </article>
+        <article class="product" data-group="men" data-sub="travel">
+          <div class="p-img"><span class="tag">Men</span>
+            <img src="images/travel.svg" alt="Travel Duffel Bag" loading="lazy">
+            <button class="wish" aria-label="Add Travel Duffel Bag to wishlist">&#9825;</button>
+          </div>
+          <h3>Travel Duffel Bag</h3>
+          <p class="stars" aria-label="4.5 out of 5 stars">★★★★½ <span>(58)</span></p>
+          <p class="price"><strong>UGX 120,000</strong></p>
+          <button class="btn add-to-cart">&#128722; Add to Cart</button>
+        </article>
+        <article class="product" data-group="kids" data-sub="kids-backpack">
+          <div class="p-img"><span class="badge">-15%</span><span class="tag">Kids</span>
+            <img src="images/kids-backpack.svg" alt="Kids Backpack" loading="lazy">
+            <button class="wish" aria-label="Add Kids Backpack to wishlist">&#9825;</button>
+          </div>
+          <h3>Kids Backpack</h3>
+          <p class="stars" aria-label="5 out of 5 stars">★★★★★ <span>(88)</span></p>
+          <p class="price"><strong>UGX 55,000</strong> <del>UGX 65,000</del></p>
+          <button class="btn add-to-cart">&#128722; Add to Cart</button>
+        </article>
+        <article class="product" data-group="kids" data-sub="sling">
+          <div class="p-img"><span class="tag">Kids</span>
+            <img src="images/sling.svg" alt="Mini Sling Bag" loading="lazy">
+            <button class="wish" aria-label="Add Mini Sling Bag to wishlist">&#9825;</button>
+          </div>
+          <h3>Mini Sling Bag</h3>
+          <p class="stars" aria-label="4.5 out of 5 stars">★★★★½ <span>(47)</span></p>
+          <p class="price"><strong>UGX 35,000</strong></p>
+          <button class="btn add-to-cart">&#128722; Add to Cart</button>
+        </article>
+        <article class="product" data-group="kids" data-sub="lunch">
+          <div class="p-img"><span class="tag">Kids</span>
+            <img src="images/lunch.svg" alt="Insulated Lunch Bag" loading="lazy">
+            <button class="wish" aria-label="Add Insulated Lunch Bag to wishlist">&#9825;</button>
+          </div>
+          <h3>Insulated Lunch Bag</h3>
+          <p class="stars" aria-label="4.5 out of 5 stars">★★★★½ <span>(73)</span></p>
+          <p class="price"><strong>UGX 25,000</strong></p>
+          <button class="btn add-to-cart">&#128722; Add to Cart</button>
+        </article>
+        <article class="product" data-group="school" data-sub="primary">
+          <div class="p-img"><span class="badge">-14%</span><span class="tag">School</span>
+            <img src="images/primary.svg" alt="Primary School Bag" loading="lazy">
+            <button class="wish" aria-label="Add Primary School Bag to wishlist">&#9825;</button>
+          </div>
+          <h3>Primary School Bag</h3>
+          <p class="stars" aria-label="4.5 out of 5 stars">★★★★½ <span>(142)</span></p>
+          <p class="price"><strong>UGX 60,000</strong> <del>UGX 70,000</del></p>
+          <button class="btn add-to-cart">&#128722; Add to Cart</button>
+        </article>
+        <article class="product" data-group="school" data-sub="secondary">
+          <div class="p-img"><span class="tag">School</span>
+            <img src="images/secondary.svg" alt="Secondary School Backpack" loading="lazy">
+            <button class="wish" aria-label="Add Secondary School Backpack to wishlist">&#9825;</button>
+          </div>
+          <h3>Secondary School Backpack</h3>
+          <p class="stars" aria-label="5 out of 5 stars">★★★★★ <span>(119)</span></p>
+          <p class="price"><strong>UGX 85,000</strong></p>
+          <button class="btn add-to-cart">&#128722; Add to Cart</button>
+        </article>
+        <article class="product" data-group="school" data-sub="secondary">
+          <div class="p-img"><span class="badge">-14%</span><span class="tag">School</span>
+            <img src="images/waterproof.svg" alt="Waterproof Student Backpack" loading="lazy">
+            <button class="wish" aria-label="Add Waterproof Student Backpack to wishlist">&#9825;</button>
+          </div>
+          <h3>Waterproof Student Backpack</h3>
+          <p class="stars" aria-label="4.5 out of 5 stars">★★★★½ <span>(84)</span></p>
+          <p class="price"><strong>UGX 95,000</strong> <del>UGX 110,000</del></p>
+          <button class="btn add-to-cart">&#128722; Add to Cart</button>
+        </article>
+        <article class="product" data-group="school" data-sub="trolley">
+          <div class="p-img"><span class="tag">School</span>
+            <img src="images/trolley.svg" alt="Trolley School Bag" loading="lazy">
+            <button class="wish" aria-label="Add Trolley School Bag to wishlist">&#9825;</button>
+          </div>
+          <h3>Trolley School Bag</h3>
+          <p class="stars" aria-label="4.5 out of 5 stars">★★★★½ <span>(39)</span></p>
+          <p class="price"><strong>UGX 120,000</strong></p>
+          <button class="btn add-to-cart">&#128722; Add to Cart</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============ PROMISES ============ -->
+    <section class="container promises" aria-label="Why shop with us">
+      <div><span>&#128142;</span><h4>Quality Materials</h4><p>Strong zips, stitching &amp; fabric</p></div>
+      <div><span>&#128666;</span><h4>Fast Delivery</h4><p>Kampala &amp; nationwide</p></div>
+      <div><span>&#128260;</span><h4>Easy Exchange</h4><p>7 days if unused</p></div>
+      <div><span>&#128241;</span><h4>Easy Payment</h4><p>Mobile Money &amp; cash on delivery</p></div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="section container about">
+      <div>
+        <p class="eyebrow">About Bagora</p>
+        <h2 class="title left">A bag for every <em>story</em></h2>
+        <p>Bagora sells carefully chosen bags for the whole family: elegant handbags for ladies, smart laptop and travel bags for men, fun backpacks for kids and tough school bags that survive the whole term.</p>
+        <p>Every bag is checked for strong zips, comfortable straps and neat finishing before it leaves the shop. Buying for a school or an event? Ask us about bulk prices.</p>
+      </div>
+      <ul class="stats">
+        <li><strong>12</strong> Categories</li>
+        <li><strong>500+</strong> Bags in stock</li>
+        <li><strong>5,000+</strong> Happy customers</li>
+        <li><strong>7 days</strong> Easy exchange</li>
+      </ul>
+    </section>
+
+    <!-- ============ REVIEWS ============ -->
+    <section id="reviews" class="section container">
+      <h2 class="title">What Customers Say</h2>
+      <div class="review-grid">
+        <blockquote><p class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>&ldquo;The leather tote looks even better in person. I get compliments every time I carry it.&rdquo;<cite>&ndash; Sarah N.</cite></blockquote>
+        <blockquote><p class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>&ldquo;Bought three school bags for my children. Strong zips and still like new after a full term.&rdquo;<cite>&ndash; David M.</cite></blockquote>
+        <blockquote><p class="stars">&#9733;&#9733;&#9733;&#9733;&#9734;</p>&ldquo;Fast delivery and the laptop bag fits my 15 inch laptop perfectly. Good price too.&rdquo;<cite>&ndash; Peter K.</cite></blockquote>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT / ORDER ============ -->
+    <section id="contact" class="section container contact">
+      <div>
+        <p class="eyebrow">Contact &amp; orders</p>
+        <h2 class="title left">Order or ask us anything</h2>
+        <p>Tell us which bag you want and where to deliver it. We confirm every order by phone or WhatsApp.</p>
+        <ul class="contact-list">
+          <li><strong>Shop:</strong> Plot 20, Bag Street, Kampala</li>
+          <li><strong>Phone / WhatsApp:</strong> <a href="tel:+256700000000">+256 700 000 000</a></li>
+          <li><strong>Email:</strong> <a href="mailto:hello@bagora.com">hello@bagora.com</a></li>
+          <li><strong>Open:</strong> Mon&ndash;Sat, 8:30 am &ndash; 7:00 pm</li>
+          <li><strong>Pay with:</strong> Mobile Money, cash on delivery</li>
+        </ul>
+      </div>
+      <!-- Netlify forms: submissions appear in your Netlify dashboard -->
+      <form name="order" method="POST" data-netlify="true" class="order-form">
+        <input type="hidden" name="form-name" value="order">
+        <label>Full name <input type="text" name="name" required></label>
+        <label>Phone number <input type="tel" name="phone" required></label>
+        <label>Which bag?
+          <select name="product" id="product-select" required>
+            <option value="">Choose a bag</option><option>Classic Leather Tote</option><option>Quilted Chain Bag</option><option>Elegant Crossbody</option><option>Everyday Shoulder Bag</option><option>Leather Look Backpack</option><option>Laptop Briefcase 15.6&quot;</option><option>Canvas Messenger Bag</option><option>Travel Duffel Bag</option><option>Kids Backpack</option><option>Mini Sling Bag</option><option>Insulated Lunch Bag</option><option>Primary School Bag</option><option>Secondary School Backpack</option><option>Waterproof Student Backpack</option><option>Trolley School Bag</option>
+          </select>
+        </label>
+        <div class="two">
+          <label>Quantity <input type="number" name="quantity" min="1" value="1" required></label>
+          <label>Delivery address <input type="text" name="address" placeholder="Or write &ldquo;pickup&rdquo;"></label>
+        </div>
+        <label>Notes (colour, size...) <textarea name="notes" rows="3"></textarea></label>
+        <button type="submit" class="btn">Send Order Request</button>
+      </form>
+    </section>
+
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a href="#home" class="logo">Bagora<small>Bags</small></a>
+        <p class="tagline">Bags for every moment, made to last.</p>
+        <div class="social"><a href="#" aria-label="Instagram">IG</a><a href="#" aria-label="Facebook">f</a><a href="#" aria-label="TikTok">TT</a><a href="#" aria-label="WhatsApp">WA</a></div>
+      </div>
+      <div><h4>Quick Links</h4><a href="#home">Home</a><a href="#shop">Shop</a><a href="#about">About</a><a href="#contact">Contact</a></div>
+      <div><h4>Categories</h4><a href="#categories">Ladies&rsquo; Bags</a><a href="#categories">Men&rsquo;s Bags</a><a href="#categories">Kids&rsquo; Bags</a><a href="#categories">School Bags</a></div>
+      <div>
+        <h4>Newsletter</h4>
+        <p class="small">Get new arrivals and offers in your inbox.</p>
+        <form class="newsletter" name="newsletter" method="POST" data-netlify="true">
+          <input type="hidden" name="form-name" value="newsletter">
+          <input type="email" name="email" placeholder="Your email address" aria-label="Email address" required>
+          <button type="submit" aria-label="Subscribe">&rarr;</button>
+        </form>
+      </div>
+    </div>
+    <p class="copyright container">&copy; <span id="year">2026</span> Bagora. All prices in Uganda Shillings (UGX). All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
