@@ -164,15 +164,19 @@ h1, h2, h3, h4 { line-height: 1.2; }
 }
 
 /* ---------- Mobile ---------- */
-@media (max-width: 720px) {
+/* ---------- Menu collapses to the hamburger button below 900px ---------- */
+@media (max-width: 900px) {
   .menu-toggle { display: block; }
   .hide-mobile { display: none; }
   .main-nav { position: absolute; top: 100%; left: 0; right: 0; flex-direction: column; gap: 0; background: #fff; padding: 8px 24px 16px; display: none; border-top: 1px solid var(--border); box-shadow: 0 8px 16px rgba(0,0,0,.08); }
   .main-nav.open { display: flex; }
   .main-nav a { padding: 12px 0; }
+}
+
+@media (max-width: 720px) {
   .hero { background: linear-gradient(180deg, #f8f1e8, #efe0cc); }
   .hero-inner { grid-template-columns: 1fr; }
-  .hero-photo { order: -1; margin: 0 -24px; }
+  .hero-photo { order: -1; margin: 0 -18px; }
   .hero-photo img { max-height: 300px; -webkit-mask-image: linear-gradient(to bottom, #000 70%, transparent); mask-image: linear-gradient(to bottom, #000 70%, transparent); }
   .product-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
 }
@@ -185,4 +189,46 @@ h1, h2, h3, h4 { line-height: 1.2; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   * { transition: none !important; }
+}
+
+/* =========================================================
+   Responsive safety net: keeps every layout inside the screen
+   on phones, tablets and desktops. Safe to leave as is.
+   ========================================================= */
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+body { overflow-x: clip; }
+h1, h2, h3, h4, p, li, a, label, cite, blockquote, td, th { overflow-wrap: anywhere; }
+
+/* Let grid/flex children shrink instead of pushing the page wider */
+[class*="grid"] > *, .hero-inner > *, .about > *, .contact > *, .wholesale > *, .why > *,
+.offer > *, .offer-inner > *, .kids-inner > *, .newsletter-inner > *, .newsletter-band > *,
+.header-inner > *, .section-head > * { min-width: 0; }
+
+input, select, textarea { max-width: 100%; min-width: 0; }
+input[type="date"], input[type="time"] { -webkit-appearance: none; appearance: none; width: 100%; min-height: 44px; }
+.newsletter { min-width: 0; }
+.newsletter input { flex: 1 1 0; min-width: 0; width: 100%; }
+.table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+
+/* ---------- Tablet and phone helpers ---------- */
+@media (max-width: 900px) {
+  .filters { gap: 6px; }
+}
+@media (max-width: 720px) {
+  input, select, textarea { font-size: 16px; }              /* stops iPhone zoom-in on focus */
+  .filter, .mode, .wish, .menu-toggle { min-height: 40px; } /* easier to tap */
+  .menu-toggle { min-width: 40px; }
+  .newsletter, .newsletter-inner .newsletter, .newsletter-band .newsletter { flex: 1 1 100%; width: 100%; max-width: 100%; }
+  .container { padding-left: 18px; padding-right: 18px; }
+  .section { padding-top: 52px; }
+}
+@media (max-width: 480px) {
+  .footer-grid { grid-template-columns: 1fr; }
+  .title, h2 { font-size: clamp(1.4rem, 6vw, 1.8rem); }
+}
+
+/* bags: keep old and new price tidy on phones */
+@media (max-width: 720px) {
+  .price del { display: block; margin: 0; }
+  .p-img img { padding: 6px; }
 }
